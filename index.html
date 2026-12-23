@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Thousand Little Reasons ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="container" id="home">
+    <div class="heart">♡</div>
+    <p class="small">A LITTLE SOMETHING FOR YOU</p>
+    <h1>A Thousand<br>Little Reasons</h1>
+    <p>Because having you as my sister is one of my favourite things in life.</p>
+    <button onclick="nextPage('family')">Open Your Surprise 💌</button>
+</section>
+
+<section class="container hidden" id="family">
+    <p class="small">WITH ALL OUR LOVE</p>
+    <h1>Family Wishes ❤️</h1>
+    <p>Four special wishes and one little audio message from our family.</p>
+
+    <h3>Family Videos 🎬</h3>
+    <div class="gallery">
+        <div class="video-item"><h3>Family Wish 1</h3><video controls preload="metadata" src="media/family1.mp4"></video></div>
+        <div class="video-item"><h3>Family Wish 2</h3><video controls preload="metadata" src="media/family2.mp4"></video></div>
+        <div class="video-item"><h3>Family Wish 3</h3><video controls preload="metadata" src="media/family3.mp4"></video></div>
+        <div class="video-item"><h3>Family Wish 4</h3><video controls preload="metadata" src="media/family4.mp4"></video></div>
+    </div>
+
+    <h3>Family Audio 🎵</h3>
+    <audio controls src="media/family-audio.mp3"></audio>
+
+    <button onclick="nextPage('friends')">Next 💕</button>
+</section>
+
+<section class="container hidden" id="friends">
+    <p class="small">FROM YOUR FAVOURITE PEOPLE</p>
+    <h1>Friends' Wishes 💕</h1>
+    <p>Four special messages from your wonderful friends.</p>
+
+    <div class="gallery">
+        <div class="video-item"><h3>Friend Wish 1</h3><video controls preload="metadata" src="media/friend1.mp4"></video></div>
+        <div class="video-item"><h3>Friend Wish 2</h3><video controls preload="metadata" src="media/friend2.mp4"></video></div>
+        <div class="video-item"><h3>Friend Wish 3</h3><video controls preload="metadata" src="media/friend3.mp4"></video></div>
+        <div class="video-item"><h3>Friend Wish 4</h3><video controls preload="metadata" src="media/friend4.mp4"></video></div>
+    </div>
+
+    <button onclick="nextPage('memories')">Next ✨</button>
+</section>
+
+<section class="container hidden" id="memories">
+    <p class="small">LITTLE MOMENTS, BIG MEMORIES</p>
+    <h1>Our Memories ✨</h1>
+    <p>One little moment that will stay in our hearts forever.</p>
+
+    <div class="gallery">
+        <div class="video-item">
+            <h3>Our Memory ❤️</h3>
+            <video controls preload="metadata" src="media/memory1.mp4"></video>
+        </div>
+    </div>
+
+    <button onclick="nextPage('myWish')">Continue ❤️</button>
+</section>
+
+<section class="container hidden" id="myWish">
+    <p class="small">FROM MY HEART</p>
+    <h1>A Little Something From Me ❤️</h1>
+    <p>I may not say it every day, but you mean more to me than words can explain.</p>
+    <p>Thank you for being part of my childhood, my laughter and my life.</p>
+    <button onclick="nextPage('childhood')">Remember When... 💗</button>
+</section>
+
+<section class="container hidden" id="childhood">
+    <p class="small">JUST YOU AND ME</p>
+    <h1>Our Little World 💗</h1>
+    <p>From our childhood memories to all our silly fights, laughter and secrets, every part of growing up with you is special.</p>
+    <p>A part of me will always treasure our little world.</p>
+    <button onclick="nextPage('personalVideo')">A Surprise From Me 🎬</button>
+</section>
+
+<section class="container hidden" id="personalVideo">
+    <p class="small">ESPECIALLY FOR YOU</p>
+    <h1>A Little Message From Me ❤️</h1>
+    <p>This one is especially from me, with all my love.</p>
+
+    <div class="video-item">
+    <h3>Just For You ❤️</h3>
+
+    <video controls playsinline preload="auto" width="100%">
+        <source src="./media/mymessage.mp4" type="video/mp4">
+        Your browser does not support this video.
+    </video>
+    </div>
+
+    <button onclick="nextPage('questions')">Last Few Questions 💌</button>
+</section>
+
+<section class="container hidden" id="questions">
+    <p class="small">BEFORE YOU CLOSE THIS BOOK</p>
+    <h1>Tell Me Something 💌</h1>
+
+    <label>1. What was the first feeling in your heart after seeing this?</label>
+    <textarea placeholder="Write here..."></textarea>
+
+    <label>2. Which part touched your heart the most?</label>
+    <textarea placeholder="Write here..."></textarea>
+
+    <label>3. What would you like to tell everyone who made this special?</label>
+    <textarea placeholder="Write here..."></textarea>
+
+    <button onclick="saveAnswers()">Save Your Answers ❤️</button>
+    <p id="result"></p>
+
+    <button onclick="nextPage('final')">Final Page 💗</button>
+</section>
+
+<section class="container hidden" id="final">
+    <div class="heart">♡</div>
+    <p class="small">ALWAYS AND FOREVER</p>
+    <h1>Supercalifragilisticexpialidocious</h1>
+    <p>No ordinary words could ever explain how special you are to me.</p>
+    <p>I'm so lucky to have you as my sister. ❤️</p>
+    <p>With all my love, always.</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
